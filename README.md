@@ -17,12 +17,7 @@ Copy code
 git clone <repository-url>
 Set up the database using the provided schema.
 
-Run the project by executing the 1.py file:
-
-bash
-Copy code
-python 1.py
-Access the app on your browser.
+Run the project by directing to backend and executing the main.py file:
 
 Contributions
 Contributions to improve functionality or performance are welcome!
